@@ -80,7 +80,7 @@ I hope you find something useful in my repositories. Feel free to reach out, col
 **See you around!** ✌️
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/794616f6-d977-4db2-ba6f-f1ab7a5c8573" width="100%" style="border-radius: 10px;" />
+  <img src="https://github.com/user-attachments/assets/af70e996-00b7-4515-a6f8-949760908868" width="90%" style="border-radius: 10px;" />
 </div>
 
 <br />
