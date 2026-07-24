@@ -220,21 +220,6 @@ alt="Profile views"
 
 ---
 
-## Currently Building
-
-> ### Reconductor
->
-> A human-led reconnaissance orchestration platform focused on scope control,
-> repeatable workflows, evidence collection, and extensible security tooling.
-
-* Building automation that supports security researchers instead of replacing them
-* Developing structured reconnaissance and asset-discovery workflows
-* Exploring vulnerability intelligence and security-data correlation
-* Improving evidence collection, reporting, and manual validation workflows
-* Learning reverse engineering, systems programming, and vulnerability research
-
----
-
 ## Technical Arsenal
 
 <div align="center">
