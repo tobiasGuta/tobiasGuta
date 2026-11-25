@@ -314,7 +314,7 @@ collaboration, constructive feedback, and security discussions are always welcom
 <br><br>
 
 <img
-src="https://github.com/user-attachments/assets/71cc45a4-f26c-4b0c-a874-0d5540a6b146"
+src="https://github.com/user-attachments/assets/a8a1b2a7-9df1-4f5e-b5fa-a76eb13b9e0b"
 width="90%"
 alt="Cybersecurity footer banner"
 />
