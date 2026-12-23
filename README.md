@@ -106,34 +106,6 @@ alt="Platforms and engineering tools"
 
 ---
 
-## Research Interests
-
-<div align="center">
-
-|           Web Security           |        Vulnerability Research       |  Reverse Engineering |
-| :------------------------------: | :---------------------------------: | :------------------: |
-| Authentication and authorization | Open-source vulnerability discovery | Windows applications |
-|  Business logic vulnerabilities  |          Secure code review         |       Browsers       |
-|           API security           |      Fuzzing and crash analysis     |   Network services   |
-|          Race conditions         |      Vulnerability intelligence     |     IoT firmware     |
-|     Reconnaissance automation    |   Exploit-development fundamentals  |   Malware analysis   |
-
-</div>
-
----
-
-## Activity Graph
-
-<div align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=tobiasGuta&theme=react-dark&hide_border=true&area=true"
-    width="100%"
-    alt="GitHub activity graph"
-  />
-</div>
-
----
-
 ## Beyond the Hunt
 
 While my main focus is security, I am a **builder at heart**.
